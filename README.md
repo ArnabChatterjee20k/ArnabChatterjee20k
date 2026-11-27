@@ -1,3 +1,12 @@
+<a href="https://dub.sh/arnab-portfolio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img alt="Arnab Chatterjee: OpenAssets, openfeed, Scout and Clipper" src="assets/banner-light.png" width="100%" />
+  </picture>
+</a>
+
+I work at [Appwrite](https://appwrite.io) as a platform engineer.
+
 # Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Arnab Chatterjee
 ---
 
