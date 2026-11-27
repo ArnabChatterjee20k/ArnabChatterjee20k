@@ -1,23 +1,28 @@
 <a href="https://dub.sh/arnab-portfolio">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-    <img alt="Arnab Chatterjee: OpenAssets, openfeed, Scout and Clipper" src="assets/banner-light.png" width="100%" />
+    <img alt="Arnab Chatterjee: OpenAssets, openfeed, FeedX and Clipper" src="assets/banner-light.png" width="100%" />
   </picture>
 </a>
 
-I work at [Appwrite](https://appwrite.io) as a platform engineer.
+I'm a platform engineer at [Appwrite](https://appwrite.io), working on the WAF, realtime, messaging and a lot around databases and the edge.
 
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Arnab Chatterjee
----
+Outside work I turn ideas into tools. Some are useful, some are weirdly fun, and every one teaches me something.
 
-## 🚀 Arnab Chatterjee  
-**Building, breaking, fixing two tools at a time 🛠️**
+**What I'm building this year**
 
-I’m a passionate developer who loves turning ideas into tools — sometimes useful, sometimes weirdly fun, always educational. From pub-sub experiments using GitHub issues to palette generators for designers or shipping a github codespaces like infra, I enjoy solving problems with clean, functional code and shipping fast.
+- **[OpenAssets](https://arnabchatterjee20k.github.io/openassets/)**: a free, editable asset library that grows by 3 kits a day
+- **[openfeed](https://openfeed.appwrite.network/)**: my reading feed, one page a day instead of a pile of tabs
+- **[FeedX](https://github.com/ArnabChatterjee20k/FeedX)**: the pipeline behind openfeed, worker pools on GitHub Actions with atomic claims in the db
+- **[Clipper](https://github.com/ArnabChatterjee20k/Clipper)**: a self-hostable media editing API
 
-I like working across the stack, experimenting with microservices, real-time systems, developer tools, and quirky product ideas. If there's a hackathon or a late-night "what-if" idea, I’m probably on it. Always chasing the next "aha!" moment.
+**All-time favourites**
 
-🔧 Devtool and backend are my personal favourites.
+- **[Feedback-SO](http://feedback-io-beta.vercel.app/)**: a feedback system I can drop into any project or event
+- **[PickPalette](http://pickpalette.netlify.app/)**: generate colour palettes from any image
+- **[GitHubMQ](https://github.com/ArnabChatterjee20k/Github-as-a-message-queue)**: GitHub issues as a message queue between services
+
+🔧 Devtools and backend are my favourites. If there's a hackathon or a late-night "what-if" idea, I'm probably on it.
 
 ---
 
